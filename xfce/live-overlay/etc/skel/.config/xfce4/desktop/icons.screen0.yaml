@@ -12,12 +12,9 @@ configs:
       width: 1920
       height: 974
   icons:
-    "/home/grafmorkov":
+    "/":
       row: 0
       col: 0
-    "/":
-      row: 1
-      col: 0
     "trash:///":
-      row: 2
+      row: 1
       col: 0
