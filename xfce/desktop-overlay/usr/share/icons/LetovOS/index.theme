@@ -1,0 +1,35 @@
+[Icon Theme]
+Name=LetovOS
+Comment=Egor Letov Everywhere
+Inherits=Papirus
+Directories=48x48/places,48x48/apps,48x48/devices,48x48/emblems,48x48/mimetypes,48x48/status
+
+[48x48/places]
+Size=48
+Type=Fixed
+Context=Places
+
+[48x48/apps]
+Size=48
+Type=Fixed
+Context=Applications
+
+[48x48/devices]
+Size=48
+Type=Fixed
+Context=Devices
+
+[48x48/emblems]
+Size=48
+Type=Fixed
+Context=Emblems
+
+[48x48/mimetypes]
+Size=48
+Type=Fixed
+Context=MimeTypes
+
+[48x48/status]
+Size=48
+Type=Fixed
+Context=Status

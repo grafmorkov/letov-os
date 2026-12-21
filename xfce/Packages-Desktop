@@ -1,0 +1,264 @@
+## Network
+
+avahi
+networkmanager
+networkmanager-openconnect
+networkmanager-openvpn
+networkmanager-vpnc
+nss-mdns # NSS support for mDNS (optdepend for avahi)
+ntp
+mobile-broadband-provider-info
+modemmanager
+openssh
+samba
+usb_modeswitch
+
+
+## Btrfs
+
+grub-btrfs
+>extra timeshift-autosnap-manjaro
+
+
+## Libraries for Sound/Audio/Video
+
+alsa-firmware
+alsa-utils
+ffmpeg
+gst-libav
+gst-plugins-bad
+gst-plugins-base
+gst-plugins-good
+gst-plugins-ugly
+libdvdcss
+manjaro-alsa
+manjaro-gstreamer
+>extra manjaro-modem
+manjaro-pipewire
+
+# ffmpeg depends on jack and pulls in jack2 instead of pipewire-jack
+pipewire-jack
+
+
+## Connect Packages
+android-tools
+android-udev
+gvfs
+gvfs-afc
+gvfs-gphoto2
+gvfs-mtp
+gvfs-nfs
+gvfs-smb
+mtpfs
+udiskie
+udisks2
+
+
+## Fonts
+
+ttf-dejavu
+noto-fonts               # default font
+noto-fonts-cjk           # asian fonts - needed big package, ~76 mb compressed
+>extra noto-fonts-emoji  # optional for noto-fonts
+>extra noto-fonts-extra  # additional languages, optional for noto-fonts
+adobe-source-sans-pro-fonts
+# adobe-source-han-sans-jp-fonts
+# adobe-source-han-sans-kr-fonts
+# adobe-source-han-sans-cn-fonts
+# >extra noto-fonts-emoji
+terminus-font
+ttf-hack-nerd                      # default monospace font
+ttf-meslo-nerd-font-powerlevel10k  # default font for manjaro-zsh-config
+>extra ttf-inconsolata
+>extra ttf-indic-otf
+>extra ttf-liberation
+>extra ttf-droid
+
+
+## Package management
+
+pamac-gtk
+#>extra pamac-snap-plugin
+>extra pamac-flatpak-plugin
+
+
+## Printing
+
+>extra manjaro-printer
+
+
+## Display manager
+lightdm
+lightdm-gtk-greeter
+lightdm-gtk-greeter-settings
+#accountsservice                   # required by xfce4-whiskermenu-plugin & mugshot, optional for lightdm
+
+
+## Xfce Group
+exo
+garcon
+thunar
+thunar-volman
+tumbler
+xfce4-appfinder
+xfce4-panel
+xfce4-power-manager
+xfce4-session
+xfce4-settings
+xfce4-terminal
+xfconf
+xfdesktop
+xfwm4
+
+
+## Xfce Goodies group
+
+mousepad
+parole                             # media player
+ristretto                          # image viewer
+thunar-archive-plugin
+thunar-media-tags-plugin
+>extra xfburn
+xfce4-battery-plugin
+xfce4-clipman-plugin
+>extra xfce4-cpufreq-plugin
+>extra xfce4-cpugraph-plugin
+>extra xfce4-dict
+>extra xfce4-diskperf-plugin
+#xfce4-eyes-plugin
+>extra xfce4-fsguard-plugin
+>extra xfce4-genmon-plugin
+>extra xfce4-mailwatch-plugin
+>extra xfce4-mount-plugin
+>extra xfce4-mpc-plugin
+>extra xfce4-netload-plugin
+>extra xfce4-notes-plugin
+xfce4-notifyd
+#xfce4-places-plugin
+xfce4-pulseaudio-plugin
+xfce4-screensaver
+xfce4-screenshooter
+>extra xfce4-sensors-plugin
+>extra xfce4-smartbookmark-plugin
+>extra xfce4-systemload-plugin
+xfce4-taskmanager
+>extra xfce4-time-out-plugin
+>extra xfce4-timer-plugin
+>extra xfce4-verve-plugin
+>extra xfce4-wavelan-plugin
+>extra xfce4-weather-plugin
+xfce4-whiskermenu-plugin
+xfce4-xkb-plugin
+
+
+# engrampa optional dependencies
+7zip                               # 7Z and ARJ archive support
+#brotli                            # Brotli compression support
+#caja                              # File archiver extension
+#cpio                              # RPM support
+unace                              # ACE archive support
+unrar                              # RAR archive support
+
+
+# tumbler optional dependencies
+ffmpegthumbnailer                  # audio and video thumbnails
+poppler-glib                       # PDF thumbnails
+#libgepub                          # EPUB thumbnails
+#libgsf                            # ODF thumbnails
+#libopenraw                        # RAW thumbnails
+#freetype2                         # font thumbnails, required by anything that needs it
+
+
+## Themes
+
+#>extra manjaro-wallpapers-18.0 letov os
+#>extra wallpapers-2018 letov os
+#>extra wallpapers-juhraya letov os
+grub-theme-manjaro
+matcha-gtk-theme
+xcursor-simpleandsoft
+xcursor-vanilla-dmz-aa
+#plymouth                          # issues with Plymouth and Xfce ?
+#plymouth-theme-manjaro
+#illyria-wallpaper letov os doesn't need this
+
+
+## Applications
+
+>extra apparmor
+bash-completion
+blueman
+>extra catfish
+dmidecode                          # optional for inxi
+engrampa
+firefox
+# >extra flashplugin
+>extra galculator
+gcolor3
+gnome-keyring                      # fix wlan segfault
+gparted
+gufw
+>extra audacious
+htop
+inxi
+#>extra libreoffice-still          # office program is chosen during install
+#light-locker                      # optional for xfce4-session, might double-lock in certain cases
+#manjaro-application-utility. letov os
+#manjaro-settings-manager-qt6. letov os
+#manjaro-settings-manager-notifier-qt6. letov os
+menulibre
+>extra plocate                     # optional for catfish
+mugshot                            # optional for xfce4-whiskermenu-plugin
+network-manager-applet
+pavucontrol                        # optional for xfce4-pulseaudio-plugin
+powertop
+evince
+>extra poppler-data                # CKJ support for pdf
+>extra thunderbird
+#>extra vlc
+#>extra viewnior                   # image viewer
+>extra yelp
+fastfetch # letov os preview
+
+## Settings packages
+
+#>extra manjaro-xfce-settings.  letov os
+#>basic manjaro-xfce-minimal-settings.  letov os
+
+
+## Xorg Input Drivers
+
+xf86-input-elographics
+xf86-input-evdev
+xf86-input-libinput
+xf86-input-void
+
+
+## Xorg Server and Graphics
+>multilib lib32-libva-intel-driver
+>multilib lib32-libva-mesa-driver
+libva-intel-driver
+libva-mesa-driver
+mesa-utils
+>multilib lib32-mesa-utils
+numlockx
+xdg-user-dirs
+xorg-server
+xorg-twm
+xorg-xinit
+xorg-xkill
+xorg-mkfontscale
+
+
+## Desktop Utils
+
+perl-file-mimeinfo                 # optional for xdg-utils
+xdg-desktop-portal-gtk
+xdg-utils
+>extra timeshift
+
+
+## Misc
+
+xiccd # enable color profile settings
+#tlp
