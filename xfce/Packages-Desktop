@@ -177,7 +177,7 @@ poppler-glib                       # PDF thumbnails
 grub-theme-manjaro
 matcha-gtk-theme
 papirus-icon-theme
-xcursor-breeze
+breeze-cursors
 xcursor-simpleandsoft
 xcursor-vanilla-dmz-aa
 #plymouth                          # issues with Plymouth and Xfce ?
