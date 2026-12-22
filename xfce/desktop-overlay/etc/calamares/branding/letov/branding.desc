@@ -1,0 +1,42 @@
+# Letov OS branding for Calamares.
+# The component name must match this directory: /etc/calamares/branding/letov.
+
+componentName: letov
+
+welcomeStyleCalamares: false
+welcomeExpandingLogo: true
+
+windowExpanding: normal
+windowSize: 900px,600px
+windowPlacement: center
+
+sidebar: widget
+navigation: widget
+
+strings:
+  productName: "LETOV OS"
+  shortProductName: "Letov"
+  version: "0.1"
+  shortVersion: "0.1"
+  versionedName: "Letov OS 0.1"
+  shortVersionedName: "Letov OS 0.1"
+  bootloaderEntryName: "Letov OS"
+  productUrl: "https://github.com/grafmorkov/letov-os"
+  supportUrl: "https://github.com/grafmorkov/letov-os/issues"
+  knownIssuesUrl: "https://github.com/grafmorkov/letov-os/issues"
+  releaseNotesUrl: "https://github.com/grafmorkov/letov-os/releases"
+
+# Calamares requires the images map; the files live next to branding.desc.
+images:
+  productIcon: "product-icon.jpg"
+  productLogo: "product-icon.jpg"
+  productWelcome: "product-welcome.jpg"
+
+style:
+  SidebarBackground: "#292f34"
+  SidebarText: "#ffffff"
+  SidebarBackgroundCurrent: "#d35400"
+  SidebarTextCurrent: "#292f34"
+
+slideshow: "show.qml"
+slideshowAPI: 2
