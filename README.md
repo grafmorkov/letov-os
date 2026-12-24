@@ -5,6 +5,19 @@ Letov OS is a shitpost GNU/Linux distro inspired by Egor Letov, a Russian punk r
 
 > The distro is based on Manjaro (i hate ubuntu)
 
+<table>
+  <tr>
+    <td width="70%">
+      <img src="assets/preview.png" width="100%">
+      <p align="center">Desktop</p>
+    </td>
+    <td width="30%">
+      <img src="assets/lightdm.png" width="100%">
+      <p align="center">LightDM</p>
+    </td>
+  </tr>
+</table>
+
 ## Features
 
 Honestly... it doesn't have any special features, only:
@@ -35,6 +48,27 @@ After installing all the required packages, run:
 ```sh
 buildiso -p xfce -qb
 ```
+
+## Installation
+
+1. Download all ISO parts from [Releases](../../releases).
+2. Place all downloaded parts in the same directory.
+3. Reassemble the ISO.
+
+**Linux:**
+```bash
+cat letov-xfce-0.1-minimal-261222-linux66.iso.part-* > letov-os.iso
+```
+
+**Windows (Command Prompt):**
+```cmd
+copy /b letov-xfce-0.1-minimal-261222-linux66.iso.part-aa+letov-xfce-0.1-minimal-261222-linux66.iso.part-ab+letov-xfce-0.1-minimal-261222-linux66.iso.part-ac letov-os.iso
+```
+
+After reassembling the ISO, write it to a USB drive using a tool such as Rufus or balenaEtcher, or attach it to a virtual machine.
+
+**Important:** Download all parts before reassembling the ISO.
+
 
 ## License
 
