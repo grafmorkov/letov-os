@@ -7,13 +7,15 @@ Letov OS is a shitpost GNU/Linux distro inspired by Egor Letov, a Russian punk r
 
 <table>
   <tr>
-    <td width="70%">
+    <td width="50%" align="center">
       <img src="assets/preview.png" width="100%">
-      <p align="center">Desktop</p>
+      <br>
+      Desktop
     </td>
-    <td width="30%">
+    <td width="50%" align="center">
       <img src="assets/lightdm.png" width="100%">
-      <p align="center">LightDM</p>
+      <br>
+      LightDM
     </td>
   </tr>
 </table>
